@@ -1,0 +1,36 @@
+# Виртуальное окружение
+.venv/
+venv/
+ENV/
+env/
+
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# База данных SQLite
+*.db
+*.sqlite3
+
+# Переменные окружения (секреты)
+.env
+.env.local
+.env.*.local
+
+# Логи
+*.log
+
+# PyCharm
+.idea/
+.vscode/
+*.iml
+
+# Файлы Alembic (если они будут)
+alembic_version
+
+# Другое
+.DS_Store
+Thumbs.db
